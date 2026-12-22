@@ -12,7 +12,7 @@ void mat_mul(Mat dst, Mat a, Mat b) {
             for (int k = 0; k < a.cols; k++) {
                 z += a.data[i*a.cols + k] * b.data[k*b.cols + j];
             }
-            dst.data[i*a.rows + j] = z;   /* save the data in the dst Mat struct */  
+            dst.data[i*dst.cols + j] = z;   /* save the data in the dst Mat struct */  
         }
     }
 }
